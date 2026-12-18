@@ -8,10 +8,17 @@ async function assignPositions(inputMembers) {
   const positions = await positionsRes.json();
   const experienceData = await experienceRes.json();
 
-  // ② 初日メンバーセット作成（ポジションのfirstDayMember）
-  const firstDayMembersSet = new Set(positions.map(pos => pos.firstDayMember));
+  // ①.5 出演回数・最終出演日データ（experience_stats.json）を取得
+  // 無いステージでも動くよう、失敗したら空として扱う
+  let statsData = {};
+  try {
+    const statsRes = await fetch(`data/${stage}/experience_stats.json`);
+    if (statsRes.ok) statsData = await statsRes.json();
+  } catch (e) {
+    statsData = {};
+  }
 
-  // ③ 各メンバーの経験ポジション数（初日含む）をカウント
+  // ② 各メンバーの経験ポジション数（初日含む）をカウント
   const experienceCountMap = {};
   for (const member of inputMembers) experienceCountMap[member] = 0;
   positions.forEach(pos => {
@@ -20,19 +27,6 @@ async function assignPositions(inputMembers) {
     const experienced = experienceData[base] || [];
     for (const m of experienced) {
       if (inputMembers.includes(m)) experienceCountMap[m]++;
-    }
-  });
-
-  // ④ メンバー → 関連ポジションの逆引きマップ（初日・経験含む）
-  const memberToPositions = {};
-  for (const m of inputMembers) memberToPositions[m] = new Set();
-  positions.forEach(pos => {
-    const base = pos.firstDayMember;
-    const experienced = experienceData[base] || [];
-    for (const m of inputMembers) {
-      if (m === base || experienced.includes(m)) {
-        memberToPositions[m].add(pos.name);
-      }
     }
   });
 
@@ -58,211 +52,147 @@ async function assignPositions(inputMembers) {
   };
   const fixedAssignments = fixedAssignmentsMap[stage] || {};
 
-  // ⑤ 全候補者リストを作成（スコア100, 75, 50, 25 を割り当て）
-  const candidates = [];
-  positions.forEach((pos, posIndex) => {
+  // ③ スコア計算
+  // 基本点: 初日＆その枠だけ経験=100 / 経験者＆その枠だけ経験=75 /
+  //         固定割り当て=70 / 初日か経験者で複数枠経験=50 / 未経験=25
+  // 出演回数ボーナス: その枠の出演回数×2点（最大+30点）で回数が多い人を優先
+  // 半年以上その枠に入っていない場合は、出演回数が多くても・固定割り当てでも
+  // -30点する（最終出演日が分からない場合は下げない）
+  const STALE_DAYS = 182;
+  const STALE_PENALTY = 30;
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  function calcScore(pos, member) {
     const base = pos.firstDayMember;
     const experienced = experienceData[base] || [];
+    const isFirstDay = base === member;
+    const isExperienced = experienced.includes(member);
+    const expCount = experienceCountMap[member] || 0;
+    const isFixed = fixedAssignments[pos.name] === member;
 
-    inputMembers.forEach((member, memberIndex) => {
-      const isFirstDay = base === member;
-      const isExperienced = experienced.includes(member);
-      const expCount = experienceCountMap[member] || 0;
-
-      let score;
-      if (isFirstDay && expCount === 1) {
-        score = 100; // 初日＆そのポジしか経験なし（特別優先）
-      } else if (!isFirstDay && isExperienced && expCount === 1) {
-        score = 75; // 経験者だが1回のみ
-      } else if ((isFirstDay || isExperienced) && expCount >= 2) {
-        score = 50; // 複数回経験者
-      } else {
-        score = 25; // 未経験者
-      }
-
-      candidates.push({
-        positionName: pos.name,
-        baseName: base,
-        member,
-        score,
-        posIndex,
-        memberIndex
-      });
-    });
-  });
-
-  // ⑥ 割り当て管理セット
-  const usedPositions = new Set();
-  const usedMembers = new Set();
-  const assignmentMap = {};
-
-  // ⑦ スコア100の割り当て（優先度最強）
-  candidates
-    .filter(c => c.score === 100)
-    .sort((a, b) => a.posIndex - b.posIndex)
-    .forEach(c => {
-      if (!usedPositions.has(c.positionName) && !usedMembers.has(c.member)) {
-        assignmentMap[c.positionName] = { member: c.member, score: 100 };
-        usedPositions.add(c.positionName);
-        usedMembers.add(c.member);
-      }
-    });
-
-  // ⑧ スコア75の割り当て（ポジション候補数が少ない順に優先）
-  const score75Candidates = candidates.filter(c =>
-    c.score === 75 &&
-    !usedPositions.has(c.positionName) &&
-    !usedMembers.has(c.member)
-  );
-  const score75MemberToPosCount = {};
-  score75Candidates.forEach(c => {
-    score75MemberToPosCount[c.member] = memberToPositions[c.member].size;
-  });
-  score75Candidates
-    .sort((a, b) => score75MemberToPosCount[a.member] - score75MemberToPosCount[b.member])
-    .forEach(c => {
-      if (!usedPositions.has(c.positionName) && !usedMembers.has(c.member)) {
-        assignmentMap[c.positionName] = { member: c.member, score: 75 };
-        usedPositions.add(c.positionName);
-        usedMembers.add(c.member);
-      }
-    });
-
-  // ⑧.5 スコア70（固定割り当て）を優先的に確定
-  Object.entries(fixedAssignments).forEach(([positionName, member]) => {
-    if (
-      inputMembers.includes(member) &&
-      !usedPositions.has(positionName) &&
-      !usedMembers.has(member)
-    ) {
-      assignmentMap[positionName] = { member, score: 70 };
-      usedPositions.add(positionName);
-      usedMembers.add(member);
-    }
-  });
-
-  // ⑨ スコア50候補者をポジション別に整理（member情報も保持）
-  const score50Candidates = candidates.filter(c =>
-    c.score === 50 &&
-    !usedPositions.has(c.positionName) &&
-    !usedMembers.has(c.member)
-  );
-  const posTo50Candidates = {};
-  score50Candidates.forEach(c => {
-    if (!posTo50Candidates[c.positionName]) posTo50Candidates[c.positionName] = [];
-    posTo50Candidates[c.positionName].push(c);
-  });
-
-  // ★ スコア50候補の優先度で候補者をソート（経験者優先、候補ポジション数少ない順、memberIndex昇順）
-  for (const pos in posTo50Candidates) {
-    posTo50Candidates[pos].sort((a, b) => {
-      const aExperienced = (experienceData[a.baseName]?.includes(a.member) || a.baseName === a.member) ? 1 : 0;
-      const bExperienced = (experienceData[b.baseName]?.includes(b.member) || b.baseName === b.member) ? 1 : 0;
-
-      const aPosCount = memberToPositions[a.member].size;
-      const bPosCount = memberToPositions[b.member].size;
-
-      if (aExperienced !== bExperienced) return bExperienced - aExperienced; // 経験者を優先
-      if (aPosCount !== bPosCount) return aPosCount - bPosCount;             // ポジション候補が少ないほうを優先
-      return a.memberIndex - b.memberIndex;                                 // 入力順昇順
-    });
-  }
-
-  // ⑩ バックトラックで最大割当数の割り当てを探すロジック
-  let bestAssignment = {};
-  let bestCount = 0;
-
-  function backtrackMaxAssign(posList, usedMembersBT, assignmentBT, index = 0) {
-    if (index >= posList.length) {
-      // 現時点の割り当て数チェック
-      const assignedCount = Object.keys(assignmentBT).length;
-      if (assignedCount > bestCount) {
-        // 最大割当数更新
-        bestCount = assignedCount;
-        bestAssignment = { ...assignmentBT };
-      }
-      return;
-    }
-
-    const pos = posList[index];
-    const candidatesForPos = posTo50Candidates[pos] || [];
-
-    let assignedHere = false;
-    for (const candidate of candidatesForPos) {
-      const member = candidate.member;
-      if (!usedMembersBT.has(member)) {
-        // 割り当てて次へ
-        assignmentBT[pos] = member;
-        usedMembersBT.add(member);
-
-        backtrackMaxAssign(posList, usedMembersBT, assignmentBT, index + 1);
-
-        // 戻す
-        delete assignmentBT[pos];
-        usedMembersBT.delete(member);
-        assignedHere = true;
-      }
-    }
-
-    if (!assignedHere) {
-      // このポジションはスキップして次へ（割り当てなし）
-      backtrackMaxAssign(posList, usedMembersBT, assignmentBT, index + 1);
-    }
-  }
-
-  const pos50List = Object.keys(posTo50Candidates);
-  backtrackMaxAssign(pos50List, new Set(), {}, 0);
-
-  // ⑪ 最大割当数のスコア50割り当て反映
-  for (const [posName, member] of Object.entries(bestAssignment)) {
-    assignmentMap[posName] = { member, score: 50 };
-    usedPositions.add(posName);
-    usedMembers.add(member);
-  }
-
-  // ⑫ スコア50割り当てで割れなかったポジション、または
-  // スコア50の候補がそもそもいなかったポジションも含めて
-  // スコア25のメンバーで割り当てる処理
-  const allUnassignedPositions = positions
-    .map(pos => pos.name)
-    .filter(pos => !assignmentMap[pos]);
-
-  candidates
-    .filter(c =>
-      c.score === 25 &&
-      allUnassignedPositions.includes(c.positionName) &&
-      !usedPositions.has(c.positionName) &&
-      !usedMembers.has(c.member)
-    )
-    .sort((a, b) => a.memberIndex - b.memberIndex)
-    .forEach(c => {
-      if (!usedPositions.has(c.positionName) && !usedMembers.has(c.member)) {
-        assignmentMap[c.positionName] = { member: c.member, score: 25 };
-        usedPositions.add(c.positionName);
-        usedMembers.add(c.member);
-      }
-    });
-
-  // ⑬ 割り当て漏れチェック（メンバーが未割り当てなら例外）
-  const unassignedMembers = inputMembers.filter(m => !usedMembers.has(m));
-  if (unassignedMembers.length > 0) {
-    throw new Error(`未割り当てのメンバーがいます: ${unassignedMembers.join(', ')}`);
-  }
-
-  // ⑭ 最終結果をポジションの順で返却（割り当て無しは「―」）
-  return positions.map(pos => {
-    if (assignmentMap[pos.name]) {
-      return {
-        positionName: pos.name,
-        member: assignmentMap[pos.name].member,
-        score: assignmentMap[pos.name].score
-      };
+    let score;
+    if (isFixed) {
+      score = 70;
+    } else if (isFirstDay && expCount === 1) {
+      score = 100;
+    } else if (!isFirstDay && isExperienced && expCount === 1) {
+      score = 75;
+    } else if ((isFirstDay || isExperienced) && expCount >= 2) {
+      score = 50;
     } else {
+      score = 25;
+    }
+
+    const stat = statsData[base]?.[member];
+    const count = stat?.count || (isFirstDay || isExperienced ? 1 : 0);
+    if (isFirstDay || isExperienced || isFixed) {
+      score += Math.min(count, 15) * 2;
+      if (stat?.last) {
+        const last = new Date(stat.last + 'T00:00:00');
+        const days = Math.floor((today - last) / 86400000);
+        if (days > STALE_DAYS) score -= STALE_PENALTY;
+      }
+    }
+
+    return { score, count, isFirstTime: !isFirstDay && !isExperienced && !isFixed };
+  }
+
+  // ④ 合計スコアが最大になる割り当てをハンガリアン法で求める
+  // 行=ポジション、列=メンバー。メンバーが少ない場合はダミー列で埋める。
+  const nPos = positions.length;
+  const nMem = inputMembers.length;
+  if (nMem > nPos) {
+    throw new Error(`メンバー数（${nMem}人）がポジション数（${nPos}）より多いです`);
+  }
+  const n = Math.max(nPos, nMem);
+  const scoreMatrix = [];
+  const detailMatrix = [];
+  for (let i = 0; i < n; i++) {
+    scoreMatrix.push([]);
+    detailMatrix.push([]);
+    for (let j = 0; j < n; j++) {
+      if (i < nPos && j < nMem) {
+        const detail = calcScore(positions[i], inputMembers[j]);
+        detailMatrix[i].push(detail);
+        // 同点なら入力順が早いメンバーを優先するため、微小な差を付ける
+        scoreMatrix[i].push(detail.score * 1000 + (nMem - j));
+      } else {
+        detailMatrix[i].push(null);
+        scoreMatrix[i].push(0);
+      }
+    }
+  }
+
+  // 最大化を最小化に変換してハンガリアン法（O(n^3)）で解く
+  const maxScore = Math.max(...scoreMatrix.flat());
+  const cost = scoreMatrix.map(row => row.map(s => maxScore - s));
+  const u = new Array(n + 1).fill(0);
+  const v = new Array(n + 1).fill(0);
+  const p = new Array(n + 1).fill(0);   // p[j] = 列jに割り当てられた行（1-indexed）
+  const way = new Array(n + 1).fill(0);
+  for (let i = 1; i <= n; i++) {
+    p[0] = i;
+    let j0 = 0;
+    const minv = new Array(n + 1).fill(Infinity);
+    const used = new Array(n + 1).fill(false);
+    do {
+      used[j0] = true;
+      const i0 = p[j0];
+      let delta = Infinity;
+      let j1 = 0;
+      for (let j = 1; j <= n; j++) {
+        if (used[j]) continue;
+        const cur = cost[i0 - 1][j - 1] - u[i0] - v[j];
+        if (cur < minv[j]) {
+          minv[j] = cur;
+          way[j] = j0;
+        }
+        if (minv[j] < delta) {
+          delta = minv[j];
+          j1 = j;
+        }
+      }
+      for (let j = 0; j <= n; j++) {
+        if (used[j]) {
+          u[p[j]] += delta;
+          v[j] -= delta;
+        } else {
+          minv[j] -= delta;
+        }
+      }
+      j0 = j1;
+    } while (p[j0] !== 0);
+    do {
+      const j1 = way[j0];
+      p[j0] = p[j1];
+      j0 = j1;
+    } while (j0 !== 0);
+  }
+  const assignment = new Array(n).fill(-1); // 行i → 列
+  for (let j = 1; j <= n; j++) {
+    if (p[j] !== 0) assignment[p[j] - 1] = j - 1;
+  }
+
+  // ⑤ 最終結果をポジションの順で返却（割り当て無しは「―」）
+  return positions.map((pos, i) => {
+    const j = assignment[i];
+    if (j >= 0 && j < nMem) {
+      const detail = detailMatrix[i][j];
       return {
         positionName: pos.name,
-        member: '―',
-        score: 0
+        member: inputMembers[j],
+        score: detail.score,
+        count: detail.count,
+        isFirstTime: detail.isFirstTime
       };
     }
+    return {
+      positionName: pos.name,
+      member: '―',
+      score: 0,
+      count: 0,
+      isFirstTime: false
+    };
   });
 }

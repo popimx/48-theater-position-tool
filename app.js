@@ -30,8 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // ポジション名 → { member, score } のマップを作成
       const positionMap = {};
-      assignedPositions.forEach(({ positionName, member, score }) => {
-        positionMap[positionName] = { member, score };
+      assignedPositions.forEach(({ positionName, member, score, isFirstTime }) => {
+        positionMap[positionName] = { member, score, isFirstTime };
       });
 
       // 表生成
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ${positions.map(pos => {
             const assigned = positionMap[pos.name];
             const member = assigned?.member || '―';
-            const remark = assigned?.score === 25 ? '初' : '';
+            const remark = assigned?.isFirstTime ? '初' : '';
             return `
               <tr>
                 <td>${pos.name}</td>
