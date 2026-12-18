@@ -15,7 +15,7 @@
     "positionId": "pos03",
     "name": "芳賀礼ポジ",
     "firstDayMember": "芳賀礼",
-    "experiencedMembers": ["池帆乃香", "泉綾乃", "坂下真心", "坂本理紗"]
+    "experiencedMembers": ["泉綾乃", "坂下真心", "池帆乃香", "坂本理紗"]
   },
   {
     "positionId": "pos04",
@@ -39,7 +39,7 @@
     "positionId": "pos07",
     "name": "龍本弥生ポジ",
     "firstDayMember": "龍本弥生",
-    "experiencedMembers": ["板垣心和", "安部若菜", "吉見純音", "平山真衣"]
+    "experiencedMembers": ["板垣心和", "平山真衣", "安部若菜", "吉見純音"]
   },
   {
     "positionId": "pos08",
@@ -63,7 +63,7 @@
     "positionId": "pos11",
     "name": "池帆乃香ポジ",
     "firstDayMember": "池帆乃香",
-    "experiencedMembers": ["中川朋香", "吉見純音", "竹田京加", "村井悠莉"]
+    "experiencedMembers": ["竹田京加", "中川朋香", "村井悠莉", "吉見純音"]
   },
   {
     "positionId": "pos12",

@@ -3,7 +3,7 @@
     "positionId": "pos1",
     "name": "清司麗菜ポジ",
     "firstDayMember": "清司麗菜",
-    "experiencedMembers": ["原愛実", "阿達夢"]
+    "experiencedMembers": ["阿達夢", "原愛実"]
   },
   {
     "positionId": "pos2",
@@ -15,13 +15,13 @@
     "positionId": "pos3",
     "name": "佐藤海里ポジ",
     "firstDayMember": "佐藤海里",
-    "experiencedMembers": ["木本杏菜", "吉原愛里衣", "佐藤柚花", "甲斐瑞季"]
+    "experiencedMembers": ["木本杏菜", "甲斐瑞季", "佐藤柚花", "吉原愛里衣"]
   },
   {
     "positionId": "pos4",
     "name": "藤崎未夢ポジ",
     "firstDayMember": "藤崎未夢",
-    "experiencedMembers": ["佐藤広花", "北村優羽"]
+    "experiencedMembers": ["北村優羽", "佐藤広花"]
   },
   {
     "positionId": "pos5",
@@ -51,13 +51,13 @@
     "positionId": "pos9",
     "name": "北村優羽ポジ",
     "firstDayMember": "北村優羽",
-    "experiencedMembers": ["木本杏菜", "安座間結", "佐藤広花", "新沢葵唯"]
+    "experiencedMembers": ["木本杏菜", "佐藤広花", "新沢葵唯", "安座間結"]
   },
   {
     "positionId": "pos10",
     "name": "木本優菜ポジ",
     "firstDayMember": "木本優菜",
-    "experiencedMembers": ["磯崎菜々", "原愛実", "佐藤広花", "皆川日和", "中田麻実"]
+    "experiencedMembers": ["磯崎菜々", "佐藤広花", "中田麻実", "皆川日和", "原愛実"]
   },
   {
     "positionId": "pos11",
@@ -75,6 +75,6 @@
     "positionId": "pos13",
     "name": "木本杏菜ポジ",
     "firstDayMember": "木本杏菜",
-    "experiencedMembers": ["水津菜月", "北澤百音", "安座間結"]
+    "experiencedMembers": ["水津菜月", "安座間結", "北澤百音"]
   }
 ]

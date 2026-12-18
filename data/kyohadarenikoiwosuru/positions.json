@@ -9,13 +9,13 @@
     "positionId": "pos02",
     "name": "大盛真歩ポジ",
     "firstDayMember": "大盛真歩",
-    "experiencedMembers": ["平田侑希", "行天優莉奈"]
+    "experiencedMembers": ["行天優莉奈", "平田侑希"]
   },
   {
     "positionId": "pos03",
     "name": "小栗有以ポジ",
     "firstDayMember": "小栗有以",
-    "experiencedMembers": ["鈴木くるみ", "山﨑空"]
+    "experiencedMembers": ["山﨑空", "鈴木くるみ"]
   },
   {
     "positionId": "pos04",
@@ -87,12 +87,12 @@
     "positionId": "pos15",
     "name": "山内瑞葵ポジ",
     "firstDayMember": "山内瑞葵",
-    "experiencedMembers": ["永野芹佳", "水島美結", "黒須遥香"]
+    "experiencedMembers": ["黒須遥香", "永野芹佳", "水島美結"]
   },
   {
     "positionId": "pos16",
     "name": "山根涼羽ポジ",
     "firstDayMember": "山根涼羽",
-    "experiencedMembers": ["久保姫菜乃", "鈴木くるみ", "畠山希美", "込山榛香"]
+    "experiencedMembers": ["久保姫菜乃", "畠山希美", "込山榛香", "鈴木くるみ"]
   }
 ]

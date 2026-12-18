@@ -15,7 +15,7 @@
     "positionId": "pos03",
     "name": "浅井裕華ポジ",
     "firstDayMember": "浅井裕華",
-    "experiencedMembers": ["青海ひな乃", "森本くるみ", "河村優愛"]
+    "experiencedMembers": ["河村優愛", "森本くるみ", "青海ひな乃"]
   },
   {
     "positionId": "pos04",
@@ -27,7 +27,7 @@
     "positionId": "pos05",
     "name": "太田彩夏ポジ",
     "firstDayMember": "太田彩夏",
-    "experiencedMembers": ["長谷川雅", "鈴木愛菜"]
+    "experiencedMembers": ["鈴木愛菜", "長谷川雅"]
   },
   {
     "positionId": "pos06",
@@ -39,7 +39,7 @@
     "positionId": "pos07",
     "name": "上村亜柚香ポジ",
     "firstDayMember": "上村亜柚香",
-    "experiencedMembers": ["太田愛恵", "鈴木愛菜", "長谷川雅", "中坂美祐"]
+    "experiencedMembers": ["太田愛恵", "鈴木愛菜", "中坂美祐", "長谷川雅"]
   },
   {
     "positionId": "pos08",
@@ -51,13 +51,13 @@
     "positionId": "pos09",
     "name": "中坂美祐ポジ",
     "firstDayMember": "中坂美祐",
-    "experiencedMembers": ["太田愛恵", "佐々木希美", "青海ひな乃", "長谷川雅"]
+    "experiencedMembers": ["佐々木希美", "太田愛恵", "長谷川雅", "青海ひな乃"]
   },
   {
     "positionId": "pos10",
     "name": "仲村和泉ポジ",
     "firstDayMember": "仲村和泉",
-    "experiencedMembers": ["倉本羽菜", "久保田怜", "鈴木愛菜", "立花菖"]
+    "experiencedMembers": ["久保田怜", "倉本羽菜", "立花菖", "鈴木愛菜"]
   },
   {
     "positionId": "pos11",
@@ -69,6 +69,6 @@
     "positionId": "pos12",
     "name": "森本くるみポジ",
     "firstDayMember": "森本くるみ",
-    "experiencedMembers": ["仲村和泉", "西井美桜"]
+    "experiencedMembers": ["西井美桜", "仲村和泉"]
   }
 ]

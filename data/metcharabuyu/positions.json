@@ -45,7 +45,7 @@
     "positionId": "pos08",
     "name": "池田典愛ポジ",
     "firstDayMember": "池田典愛",
-    "experiencedMembers": ["池帆乃香", "西田帆花", "宮原心音", "村井悠莉", "青原和花", "吉見純音", "山口美桜"]
+    "experiencedMembers": ["西田帆花", "宮原心音", "村井悠莉", "山口美桜", "池帆乃香", "青原和花", "吉見純音"]
   },
   {
     "positionId": "pos09",
@@ -81,7 +81,7 @@
     "positionId": "pos14",
     "name": "西島梨央ポジ",
     "firstDayMember": "西島梨央",
-    "experiencedMembers": ["木根彩呂花", "竹田京加", "赤松昊", "岡腰星来"]
+    "experiencedMembers": ["岡腰星来", "木根彩呂花", "竹田京加", "赤松昊"]
   },
   {
     "positionId": "pos15",

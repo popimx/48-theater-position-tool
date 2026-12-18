@@ -3,55 +3,55 @@
     "positionId": "pos1",
     "name": "伊藤虹々美ポジ",
     "firstDayMember": "伊藤虹々美",
-    "experiencedMembers": ["太田愛恵", "宮本倫花", "桒原椿"]
+    "experiencedMembers": ["桒原椿", "宮本倫花", "太田愛恵"]
   },
   {
     "positionId": "pos2",
     "name": "松川みゆポジ",
     "firstDayMember": "松川みゆ",
-    "experiencedMembers": ["南澤恋々", "佐々木希美", "矢島凪"]
+    "experiencedMembers": ["佐々木希美", "南澤恋々", "矢島凪"]
   },
   {
     "positionId": "pos3",
     "name": "奥野心羽ポジ",
     "firstDayMember": "奥野心羽",
-    "experiencedMembers": ["川村昇子", "佐々木希美"]
+    "experiencedMembers": ["佐々木希美", "川村昇子"]
   },
   {
     "positionId": "pos4",
     "name": "河村優愛ポジ",
     "firstDayMember": "河村優愛",
-    "experiencedMembers": ["倉本羽菜", "佐々木希美"]
+    "experiencedMembers": ["佐々木希美", "倉本羽菜"]
   },
   {
     "positionId": "pos5",
     "name": "長谷川雅ポジ",
     "firstDayMember": "長谷川雅",
-    "experiencedMembers": ["近藤海琴", "久保田怜"]
+    "experiencedMembers": ["久保田怜", "近藤海琴"]
   },
   {
     "positionId": "pos6",
     "name": "太田愛恵ポジ",
     "firstDayMember": "太田愛恵",
-    "experiencedMembers": ["福原心春", "宮本倫花"]
+    "experiencedMembers": ["宮本倫花", "福原心春"]
   },
   {
     "positionId": "pos7",
     "name": "川村昇子ポジ",
     "firstDayMember": "川村昇子",
-    "experiencedMembers": ["福原心春", "横井志穂", "飯田ゆら"]
+    "experiencedMembers": ["飯田ゆら", "横井志穂", "福原心春"]
   },
   {
     "positionId": "pos8",
     "name": "雲井紗菜ポジ",
     "firstDayMember": "雲井紗菜",
-    "experiencedMembers": ["川村昇子", "横井志穂", "桜井愛莉咲", "中尾楓華"]
+    "experiencedMembers": ["川村昇子", "中尾楓華", "横井志穂", "桜井愛莉咲"]
   },
   {
     "positionId": "pos9",
     "name": "倉本羽菜ポジ",
     "firstDayMember": "倉本羽菜",
-    "experiencedMembers": ["太田愛恵", "久保田怜", "立花菖", "竹下茉莉花"]
+    "experiencedMembers": ["久保田怜", "立花菖", "太田愛恵", "竹下茉莉花"]
   },
   {
     "positionId": "pos10",
@@ -63,12 +63,12 @@
     "positionId": "pos11",
     "name": "近藤海琴ポジ",
     "firstDayMember": "近藤海琴",
-    "experiencedMembers": ["桒原椿", "久保田怜", "佐々木希美", "立花菖"]
+    "experiencedMembers": ["桒原椿", "佐々木希美", "久保田怜", "立花菖"]
   },
   {
     "positionId": "pos12",
     "name": "南澤恋々ポジ",
     "firstDayMember": "南澤恋々",
-    "experiencedMembers": ["田村真悠", "聖遥花", "桜井愛莉咲", "竹下茉莉花"]
+    "experiencedMembers": ["竹下茉莉花", "田村真悠", "聖遥花", "桜井愛莉咲"]
   }
 ]

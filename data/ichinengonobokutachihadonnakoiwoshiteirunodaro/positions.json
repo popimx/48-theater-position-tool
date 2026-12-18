@@ -9,7 +9,7 @@
     "positionId": "pos02",
     "name": "石橋颯ポジ",
     "firstDayMember": "石橋颯",
-    "experiencedMembers": ["龍頭綺音", "石松結菜"]
+    "experiencedMembers": ["石松結菜", "龍頭綺音"]
   },
   {
     "positionId": "pos03",
@@ -39,18 +39,18 @@
     "positionId": "pos07",
     "name": "中野南実ポジ",
     "firstDayMember": "中野南実",
-    "experiencedMembers": ["松永悠良", "豊永阿紀"]
+    "experiencedMembers": ["豊永阿紀", "松永悠良"]
   },
   {
     "positionId": "pos08",
     "name": "藤野心葉ポジ",
     "firstDayMember": "藤野心葉",
-    "experiencedMembers": ["坂本りの", "山内祐奈"]
+    "experiencedMembers": ["山内祐奈", "坂本りの"]
   },
   {
     "positionId": "pos09",
     "name": "龍頭綺音ポジ",
     "firstDayMember": "龍頭綺音",
-    "experiencedMembers": ["松永悠良", "山内祐奈", "北川陽彩"]
+    "experiencedMembers": ["北川陽彩", "松永悠良", "山内祐奈"]
   }
 ]

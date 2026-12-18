@@ -3,60 +3,60 @@
     "positionId": "pos01",
     "name": "上西怜ポジ",
     "firstDayMember": "上西怜",
-    "experiencedMembers": ["芳賀礼", "隅野和奏", "前田令子", "眞鍋杏樹"]
+    "experiencedMembers": ["前田令子", "隅野和奏", "眞鍋杏樹", "芳賀礼"]
   },
   {
     "positionId": "pos02",
     "name": "山本望叶ポジ",
     "firstDayMember": "山本望叶",
-    "experiencedMembers": ["板垣心和", "芳賀礼", "前田令子", "眞鍋杏樹"]
+    "experiencedMembers": ["板垣心和", "前田令子", "眞鍋杏樹", "芳賀礼"]
   },
   {
     "positionId": "pos03",
     "name": "貞野遥香ポジ",
     "firstDayMember": "貞野遥香",
-    "experiencedMembers": ["池帆乃香", "板垣心和", "芳賀礼", "和田海佑", "新澤菜央", "眞鍋杏樹"]
+    "experiencedMembers": ["板垣心和", "新澤菜央", "眞鍋杏樹", "和田海佑", "池帆乃香", "芳賀礼"]
   },
   {
     "positionId": "pos04",
     "name": "前田令子ポジ",
     "firstDayMember": "前田令子",
-    "experiencedMembers": ["池帆乃香", "西由真", "塩月希依音", "原かれん", "眞鍋杏樹", "石田優美"]
+    "experiencedMembers": ["塩月希依音", "石田優美", "原かれん", "眞鍋杏樹", "池帆乃香", "西由真"]
   },
   {
     "positionId": "pos05",
     "name": "隅野和奏ポジ",
     "firstDayMember": "隅野和奏",
-    "experiencedMembers": ["板垣心和", "西田帆花", "吉見純音", "鵜野みずき", "松野美桜", "出口結菜"]
+    "experiencedMembers": ["板垣心和", "西田帆花", "鵜野みずき", "出口結菜", "松野美桜", "吉見純音"]
   },
   {
     "positionId": "pos06",
     "name": "和田海佑ポジ",
     "firstDayMember": "和田海佑",
-    "experiencedMembers": ["西田帆花", "吉見純音", "田中雪乃", "龍本弥生", "水田詩織", "早川夢菜"]
+    "experiencedMembers": ["龍本弥生", "西田帆花", "水田詩織", "早川夢菜", "田中雪乃", "吉見純音"]
   },
   {
     "positionId": "pos07",
     "name": "原かれんポジ",
     "firstDayMember": "原かれん",
-    "experiencedMembers": ["池帆乃香", "田中美空", "芳賀礼", "吉見純音", "塩月希依音"]
+    "experiencedMembers": ["塩月希依音", "田中美空", "池帆乃香", "芳賀礼", "吉見純音"]
   },
   {
     "positionId": "pos08",
     "name": "眞鍋杏樹ポジ",
     "firstDayMember": "眞鍋杏樹",
-    "experiencedMembers": ["西島梨央", "西田帆花", "三鴨くるみ", "青原和花", "桜田彩叶", "松野美桜"]
+    "experiencedMembers": ["桜田彩叶", "西島梨央", "西田帆花", "三鴨くるみ", "松野美桜", "青原和花"]
   },
   {
     "positionId": "pos09",
     "name": "早川夢菜ポジ",
     "firstDayMember": "早川夢菜",
-    "experiencedMembers": ["板垣心和", "田中美空", "西由真", "福野杏実", "鵜野みずき"]
+    "experiencedMembers": ["板垣心和", "田中美空", "福野杏実", "鵜野みずき", "西由真"]
   },
   {
     "positionId": "pos10",
     "name": "池帆乃香ポジ",
     "firstDayMember": "池帆乃香",
-    "experiencedMembers": ["西島梨央", "吉見純音", "池田典愛", "舟橋礼菜", "村井悠莉"]
+    "experiencedMembers": ["池田典愛", "西島梨央", "村井悠莉", "舟橋礼菜", "吉見純音"]
   }
 ]

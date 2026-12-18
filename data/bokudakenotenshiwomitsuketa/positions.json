@@ -15,13 +15,13 @@
     "positionId": "pos03",
     "name": "江口心々華ポジ",
     "firstDayMember": "江口心々華",
-    "experiencedMembers": ["大内梨果", "井澤美優"]
+    "experiencedMembers": ["井澤美優", "大内梨果"]
   },
   {
     "positionId": "pos04",
     "name": "栗山梨奈ポジ",
     "firstDayMember": "栗山梨奈",
-    "experiencedMembers": ["田中伊桜莉", "江口心々華"]
+    "experiencedMembers": ["江口心々華", "田中伊桜莉"]
   },
   {
     "positionId": "pos05",
@@ -33,13 +33,13 @@
     "positionId": "pos06",
     "name": "地頭江音々ポジ",
     "firstDayMember": "地頭江音々",
-    "experiencedMembers": ["竹本くるみ", "大内梨果", "福井可憐"]
+    "experiencedMembers": ["竹本くるみ", "福井可憐", "大内梨果"]
   },
   {
     "positionId": "pos07",
     "name": "福井可憐ポジ",
     "firstDayMember": "福井可憐",
-    "experiencedMembers": ["大庭凜咲", "石井彩音"]
+    "experiencedMembers": ["石井彩音", "大庭凜咲"]
   },
   {
     "positionId": "pos08",

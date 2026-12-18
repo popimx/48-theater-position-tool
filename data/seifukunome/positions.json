@@ -3,72 +3,72 @@
     "positionId": "pos01",
     "name": "大村杏ポジ",
     "firstDayMember": "大村杏",
-    "experiencedMembers": ["伊藤虹々美", "篠原京香", "河村優愛", "長谷川雅", "坂本真凛", "佐藤佳穂", "松本慈子", "青海ひな乃", "井田玲音名", "西井美桜", "柿元礼愛", "奥野心羽"]
+    "experiencedMembers": ["伊藤虹々美", "坂本真凛", "奥野心羽", "佐藤佳穂", "篠原京香", "松本慈子", "井田玲音名", "河村優愛", "西井美桜", "長谷川雅", "青海ひな乃", "柿元礼愛"]
   },
   {
     "positionId": "pos02",
     "name": "篠原京香ポジ",
     "firstDayMember": "篠原京香",
-    "experiencedMembers": ["奥野心羽", "倉島杏実", "井上瑠夏", "太田彩夏", "鈴木愛來", "青木詩織", "太田愛恵"]
+    "experiencedMembers": ["倉島杏実", "井上瑠夏", "奥野心羽", "太田彩夏", "太田愛恵", "青木詩織", "鈴木愛來"]
   },
   {
     "positionId": "pos03",
     "name": "杉本りいなポジ",
     "firstDayMember": "杉本りいな",
-    "experiencedMembers": ["南澤恋々", "奥野心羽", "倉本羽菜", "近藤海琴", "井田玲音名", "佐々木希美", "柿元礼愛", "田村真悠", "池田楓", "立花菖"]
+    "experiencedMembers": ["佐々木希美", "南澤恋々", "奥野心羽", "倉本羽菜", "近藤海琴", "立花菖", "井田玲音名", "田村真悠", "池田楓", "柿元礼愛"]
   },
   {
     "positionId": "pos04",
     "name": "森本くるみポジ",
     "firstDayMember": "森本くるみ",
-    "experiencedMembers": ["伊藤虹々美", "奥野心羽", "長谷川雅", "赤堀君江", "倉本羽菜"]
+    "experiencedMembers": ["伊藤虹々美", "奥野心羽", "倉本羽菜", "赤堀君江", "長谷川雅"]
   },
   {
     "positionId": "pos05",
     "name": "山村さくらポジ",
     "firstDayMember": "山村さくら",
-    "experiencedMembers": ["南澤恋々", "鈴木恋奈", "太田愛恵", "宮本倫花", "川村昇子"]
+    "experiencedMembers": ["鈴木恋奈", "南澤恋々", "川村昇子", "宮本倫花", "太田愛恵"]
   },
   {
     "positionId": "pos06",
     "name": "伊藤虹々美ポジ",
     "firstDayMember": "伊藤虹々美",
-    "experiencedMembers": ["原優寧", "倉本羽菜", "青木莉樺", "中坂美祐", "久保田怜", "田村真悠"]
+    "experiencedMembers": ["原優寧", "久保田怜", "倉本羽菜", "青木莉樺", "中坂美祐", "田村真悠"]
   },
   {
     "positionId": "pos07",
     "name": "奥野心羽ポジ",
     "firstDayMember": "奥野心羽",
-    "experiencedMembers": ["篠原京香", "相川暖花", "太田愛恵", "西井美桜", "久保田怜", "北野瑠華"]
+    "experiencedMembers": ["相川暖花", "久保田怜", "篠原京香", "太田愛恵", "西井美桜", "北野瑠華"]
   },
   {
     "positionId": "pos08",
     "name": "柿元礼愛ポジ",
     "firstDayMember": "柿元礼愛",
-    "experiencedMembers": ["杉本りいな", "伊藤実希", "浅井裕華", "井田玲音名", "上村亜柚香", "斉藤真木子", "西井美桜"]
+    "experiencedMembers": ["杉本りいな", "伊藤実希", "浅井裕華", "井田玲音名", "西井美桜", "斉藤真木子", "上村亜柚香"]
   },
   {
     "positionId": "pos09",
     "name": "河村優愛ポジ",
     "firstDayMember": "河村優愛",
-    "experiencedMembers": ["南澤恋々", "長谷川雅", "石黒友月", "岡本彩夏", "上村亜柚香", "伊藤実希", "松本慈子"]
+    "experiencedMembers": ["石黒友月", "南澤恋々", "伊藤実希", "松本慈子", "長谷川雅", "上村亜柚香", "岡本彩夏"]
   },
   {
     "positionId": "pos10",
     "name": "倉本羽菜ポジ",
     "firstDayMember": "倉本羽菜",
-    "experiencedMembers": ["原優寧", "河村優愛", "桒原椿", "赤堀君江", "太田愛恵", "宮本倫花"]
+    "experiencedMembers": ["桒原椿", "原優寧", "宮本倫花", "赤堀君江", "太田愛恵", "河村優愛"]
   },
   {
     "positionId": "pos11",
     "name": "鈴木愛來ポジ",
     "firstDayMember": "鈴木愛來",
-    "experiencedMembers": ["松川みゆ", "奥野心羽", "河村優愛", "熊崎晴香", "倉島杏実", "荒野姫楓", "佐々木希美", "中坂美祐", "青木莉樺"]
+    "experiencedMembers": ["熊崎晴香", "倉島杏実", "佐々木希美", "松川みゆ", "荒野姫楓", "奥野心羽", "青木莉樺", "河村優愛", "中坂美祐"]
   },
   {
     "positionId": "pos12",
     "name": "松川みゆポジ",
     "firstDayMember": "松川みゆ",
-    "experiencedMembers": ["倉本羽菜", "近藤海琴", "川村昇子", "加藤皐生", "鎌田菜月", "桒原椿", "西井美桜"]
+    "experiencedMembers": ["桒原椿", "鎌田菜月", "川村昇子", "倉本羽菜", "近藤海琴", "西井美桜", "加藤皐生"]
   }
 ]
