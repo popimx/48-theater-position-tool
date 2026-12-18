@@ -3,13 +3,13 @@
     "positionId": "pos1",
     "name": "伊藤虹々美ポジ",
     "firstDayMember": "伊藤虹々美",
-    "experiencedMembers": ["太田愛恵", "宮本倫花"]
+    "experiencedMembers": ["太田愛恵", "宮本倫花", "桒原椿"]
   },
   {
     "positionId": "pos2",
     "name": "松川みゆポジ",
     "firstDayMember": "松川みゆ",
-    "experiencedMembers": ["南澤恋々", "佐々木希美"]
+    "experiencedMembers": ["南澤恋々", "佐々木希美", "矢島凪"]
   },
   {
     "positionId": "pos3",
@@ -39,25 +39,25 @@
     "positionId": "pos7",
     "name": "川村昇子ポジ",
     "firstDayMember": "川村昇子",
-    "experiencedMembers": ["福原心春", "横井志穂"]
+    "experiencedMembers": ["福原心春", "横井志穂", "飯田ゆら"]
   },
   {
     "positionId": "pos8",
     "name": "雲井紗菜ポジ",
     "firstDayMember": "雲井紗菜",
-    "experiencedMembers": ["川村昇子", "横井志穂"]
+    "experiencedMembers": ["川村昇子", "横井志穂", "桜井愛莉咲", "中尾楓華"]
   },
   {
     "positionId": "pos9",
     "name": "倉本羽菜ポジ",
     "firstDayMember": "倉本羽菜",
-    "experiencedMembers": ["太田愛恵", "久保田怜", "立花菖"]
+    "experiencedMembers": ["太田愛恵", "久保田怜", "立花菖", "竹下茉莉花"]
   },
   {
     "positionId": "pos10",
     "name": "桒原椿ポジ",
     "firstDayMember": "桒原椿",
-    "experiencedMembers": ["田村真悠"]
+    "experiencedMembers": ["田村真悠", "聖遥花"]
   },
   {
     "positionId": "pos11",
@@ -69,6 +69,6 @@
     "positionId": "pos12",
     "name": "南澤恋々ポジ",
     "firstDayMember": "南澤恋々",
-    "experiencedMembers": ["田村真悠", "聖遥花"]
+    "experiencedMembers": ["田村真悠", "聖遥花", "桜井愛莉咲", "竹下茉莉花"]
   }
 ]

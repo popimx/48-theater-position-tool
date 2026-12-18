@@ -3,31 +3,31 @@
     "positionId": "pos01",
     "name": "荒野姫楓ポジ",
     "firstDayMember": "荒野姫楓",
-    "experiencedMembers": ["倉島杏実", "澤田奏音"]
+    "experiencedMembers": ["倉島杏実", "澤田奏音", "久保田怜"]
   },
   {
     "positionId": "pos02",
     "name": "池田楓ポジ",
     "firstDayMember": "池田楓",
-    "experiencedMembers": ["近藤海琴", "仲村和泉", "久保田怜", "澤田奏音"]
+    "experiencedMembers": ["近藤海琴", "仲村和泉", "久保田怜", "澤田奏音", "倉島杏実", "雲井紗菜", "立花菖", "川村昇子"]
   },
   {
     "positionId": "pos03",
     "name": "伊藤実希ポジ",
     "firstDayMember": "伊藤実希",
-    "experiencedMembers": []
+    "experiencedMembers": ["荒野姫楓"]
   },
   {
     "positionId": "pos04",
     "name": "井上瑠夏ポジ",
     "firstDayMember": "井上瑠夏",
-    "experiencedMembers": []
+    "experiencedMembers": ["倉本羽菜"]
   },
   {
     "positionId": "pos05",
     "name": "奥野心羽ポジ",
     "firstDayMember": "奥野心羽",
-    "experiencedMembers": ["倉本羽菜", "近藤海琴"]
+    "experiencedMembers": ["倉本羽菜", "近藤海琴", "太田愛恵", "宮本倫花", "川村昇子"]
   },
   {
     "positionId": "pos06",
@@ -39,7 +39,7 @@
     "positionId": "pos07",
     "name": "北川愛乃ポジ",
     "firstDayMember": "北川愛乃",
-    "experiencedMembers": ["池田楓", "井田玲音名"]
+    "experiencedMembers": ["池田楓", "井田玲音名", "佐々木希美"]
   },
   {
     "positionId": "pos08",
@@ -51,24 +51,24 @@
     "positionId": "pos09",
     "name": "篠原京香ポジ",
     "firstDayMember": "篠原京香",
-    "experiencedMembers": ["倉本羽菜"]
+    "experiencedMembers": ["倉本羽菜", "太田愛恵", "宮本倫花"]
   },
   {
     "positionId": "pos10",
     "name": "菅原茉椰ポジ",
     "firstDayMember": "菅原茉椰",
-    "experiencedMembers": ["篠原京香"]
+    "experiencedMembers": ["篠原京香", "奥野心羽"]
   },
   {
     "positionId": "pos11",
     "name": "藤本冬香ポジ",
     "firstDayMember": "藤本冬香",
-    "experiencedMembers": ["近藤海琴", "太田愛恵"]
+    "experiencedMembers": ["近藤海琴", "太田愛恵", "雲井紗菜"]
   },
   {
     "positionId": "pos12",
     "name": "松本慈子ポジ",
     "firstDayMember": "松本慈子",
-    "experiencedMembers": ["倉本羽菜"]
+    "experiencedMembers": ["倉本羽菜", "佐々木希美", "久保田怜"]
   }
 ]

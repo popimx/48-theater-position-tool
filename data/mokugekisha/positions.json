@@ -15,13 +15,13 @@
     "positionId": "pos03",
     "name": "市村愛里ポジ",
     "firstDayMember": "市村愛里",
-    "experiencedMembers": ["生野莉奈", "石松結菜", "藤野心葉", "立花心良", "森﨑冴彩"]
+    "experiencedMembers": ["生野莉奈", "石松結菜", "藤野心葉", "立花心良", "森﨑冴彩", "山内祐奈", "福井可憐"]
   },
   {
     "positionId": "pos04",
     "name": "伊藤優絵瑠ポジ",
     "firstDayMember": "伊藤優絵瑠",
-    "experiencedMembers": ["生野莉奈", "石松結菜", "渋井美奈", "山内祐奈", "井澤美優", "川平聖"]
+    "experiencedMembers": ["生野莉奈", "石松結菜", "渋井美奈", "山内祐奈", "井澤美優", "川平聖", "藤野心葉", "松永悠良"]
   },
   {
     "positionId": "pos05",
@@ -33,13 +33,13 @@
     "positionId": "pos06",
     "name": "小田彩加ポジ",
     "firstDayMember": "小田彩加",
-    "experiencedMembers": ["生野莉奈", "石松結菜", "梁瀬鈴雅", "龍頭綺音", "江口心々華", "大内梨果", "福井可憐"]
+    "experiencedMembers": ["生野莉奈", "石松結菜", "梁瀬鈴雅", "龍頭綺音", "江口心々華", "大内梨果", "福井可憐", "藤野心葉"]
   },
   {
     "positionId": "pos07",
     "name": "川平聖ポジ",
     "firstDayMember": "川平聖",
-    "experiencedMembers": ["渋井美奈", "中野南実", "藤野心葉", "龍頭綺音", "秋吉優花", "井澤美優", "猪原絆愛", "今村麻莉愛", "大庭凜咲", "田中伊桜莉", "石川歩実優", "猪島莉玲亜", "長野らら", "吉田めい", "馬場彩華", "片平紗麗"]
+    "experiencedMembers": ["渋井美奈", "中野南実", "藤野心葉", "龍頭綺音", "秋吉優花", "井澤美優", "猪原絆愛", "今村麻莉愛", "大庭凜咲", "田中伊桜莉", "石川歩実優", "猪島莉玲亜", "長野らら", "吉田めい", "馬場彩華", "片平紗麗", "石井彩音"]
   },
   {
     "positionId": "pos08",
@@ -51,37 +51,37 @@
     "positionId": "pos09",
     "name": "堺萌香ポジ",
     "firstDayMember": "堺萌香",
-    "experiencedMembers": ["石松結菜", "中野南実", "藤野心葉", "大内梨果", "立花心良", "森﨑冴彩"]
+    "experiencedMembers": ["石松結菜", "中野南実", "藤野心葉", "大内梨果", "立花心良", "森﨑冴彩", "吉田めい", "松永悠良"]
   },
   {
     "positionId": "pos10",
     "name": "坂本りのポジ",
     "firstDayMember": "坂本りの",
-    "experiencedMembers": ["北川陽彩", "藤野心葉", "松永悠良", "江浦優香", "栗山梨奈", "竹本くるみ", "立花心良", "福井可憐", "森﨑冴彩", "松本苺花"]
+    "experiencedMembers": ["北川陽彩", "藤野心葉", "松永悠良", "江浦優香", "栗山梨奈", "竹本くるみ", "立花心良", "福井可憐", "森﨑冴彩", "松本苺花", "猪島莉玲亜", "靏川那智", "石川歩実優", "吉田めい", "長野らら"]
   },
   {
     "positionId": "pos11",
     "name": "豊永阿紀ポジ",
     "firstDayMember": "豊永阿紀",
-    "experiencedMembers": ["市村愛里", "北川陽彩", "梁瀬鈴雅"]
+    "experiencedMembers": ["市村愛里", "北川陽彩", "梁瀬鈴雅", "山内祐奈"]
   },
   {
     "positionId": "pos12",
     "name": "最上奈那華ポジ",
     "firstDayMember": "最上奈那華",
-    "experiencedMembers": ["坂本りの", "藤野心葉", "田中伊桜莉"]
+    "experiencedMembers": ["坂本りの", "藤野心葉", "田中伊桜莉", "北川陽彩"]
   },
   {
     "positionId": "pos13",
     "name": "矢吹奈子ポジ",
     "firstDayMember": "矢吹奈子",
-    "experiencedMembers": ["北川陽彩", "渋井美奈", "福井可憐", "最上奈那華"]
+    "experiencedMembers": ["北川陽彩", "渋井美奈", "福井可憐", "最上奈那華", "豊永阿紀"]
   },
   {
     "positionId": "pos14",
     "name": "山内祐奈ポジ",
     "firstDayMember": "山内祐奈",
-    "experiencedMembers": ["石松結菜", "龍頭綺音", "江口心々華", "福井可憐", "安井妃奈", "長野らら", "松本苺花", "山川万里愛", "吉田めい"]
+    "experiencedMembers": ["石松結菜", "龍頭綺音", "江口心々華", "福井可憐", "安井妃奈", "長野らら", "松本苺花", "山川万里愛", "吉田めい", "呉優菜", "中野南実"]
   },
   {
     "positionId": "pos15",
