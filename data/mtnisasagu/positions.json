@@ -3,141 +3,96 @@
     "positionId": "pos1",
     "name": "秋山由奈ポジ",
     "firstDayMember": "秋山由奈",
-    "experiencedMembers": [
-      "徳永羚海",
-      "大賀彩姫"
-    ]
+    "experiencedMembers": ["徳永羚海", "大賀彩姫"]
   },
   {
     "positionId": "pos2",
     "name": "新井彩永ポジ",
     "firstDayMember": "新井彩永",
-    "experiencedMembers": [
-      "工藤華純",
-      "渡邉葵心"
-    ]
+    "experiencedMembers": ["工藤華純", "渡邉葵心"]
   },
   {
     "positionId": "pos3",
     "name": "伊藤百花ポジ",
     "firstDayMember": "伊藤百花",
-    "experiencedMembers": [
-      "久保姫菜乃",
-      "橋本恵理子"
-    ]
+    "experiencedMembers": ["久保姫菜乃", "橋本恵理子"]
   },
   {
     "positionId": "pos4",
     "name": "小栗有以ポジ",
     "firstDayMember": "小栗有以",
-    "experiencedMembers": [
-      "奥本カイリ",
-      "田中沙友利"
-    ]
+    "experiencedMembers": ["奥本カイリ", "田中沙友利"]
   },
   {
     "positionId": "pos5",
     "name": "行天優莉奈ポジ",
     "firstDayMember": "行天優莉奈",
-    "experiencedMembers": [
-      "平田侑希"
-    ]
+    "experiencedMembers": ["平田侑希"]
   },
   {
     "positionId": "pos6",
     "name": "倉野尾成美ポジ",
     "firstDayMember": "倉野尾成美",
-    "experiencedMembers": [
-      "岩立沙穂",
-      "正鋳真優"
-    ]
+    "experiencedMembers": ["岩立沙穂", "正鋳真優"]
   },
   {
     "positionId": "pos7",
     "name": "坂川陽香ポジ",
     "firstDayMember": "坂川陽香",
-    "experiencedMembers": [
-      "丸山ひなた"
-    ]
+    "experiencedMembers": ["丸山ひなた"]
   },
   {
     "positionId": "pos8",
     "name": "佐藤綺星ポジ",
     "firstDayMember": "佐藤綺星",
-    "experiencedMembers": [
-      "太田有紀",
-      "髙橋彩音"
-    ]
+    "experiencedMembers": ["太田有紀", "髙橋彩音"]
   },
   {
     "positionId": "pos9",
     "name": "下尾みうポジ",
     "firstDayMember": "下尾みう",
-    "experiencedMembers": [
-      "迫由芽実",
-      "千葉恵里"
-    ]
+    "experiencedMembers": ["迫由芽実", "千葉恵里"]
   },
   {
     "positionId": "pos10",
     "name": "長友彩海ポジ",
     "firstDayMember": "長友彩海",
-    "experiencedMembers": [
-      "武藤小麟",
-      "髙橋舞桜"
-    ]
+    "experiencedMembers": ["武藤小麟", "髙橋舞桜"]
   },
   {
     "positionId": "pos11",
     "name": "成田香姫奈ポジ",
     "firstDayMember": "成田香姫奈",
-    "experiencedMembers": [
-      "橋本陽菜"
-    ]
+    "experiencedMembers": ["橋本陽菜"]
   },
   {
     "positionId": "pos12",
     "name": "福岡聖菜ポジ",
     "firstDayMember": "福岡聖菜",
-    "experiencedMembers": [
-      "川村結衣",
-      "牧戸愛茉"
-    ]
+    "experiencedMembers": ["川村結衣", "牧戸愛茉"]
   },
   {
     "positionId": "pos13",
     "name": "八木愛月ポジ",
     "firstDayMember": "八木愛月",
-    "experiencedMembers": [
-      "永野芹佳",
-      "森川優"
-    ]
+    "experiencedMembers": ["永野芹佳", "森川優"]
   },
   {
     "positionId": "pos14",
     "name": "山内瑞葵ポジ",
     "firstDayMember": "山内瑞葵",
-    "experiencedMembers": [
-      "黒須遥香",
-      "山口結愛"
-    ]
+    "experiencedMembers": ["黒須遥香", "山口結愛"]
   },
   {
     "positionId": "pos15",
     "name": "山﨑空ポジ",
     "firstDayMember": "山﨑空",
-    "experiencedMembers": [
-      "布袋百椛",
-      "水島美結"
-    ]
+    "experiencedMembers": ["布袋百椛", "水島美結"]
   },
   {
     "positionId": "pos16",
     "name": "近藤沙樹ポジ",
     "firstDayMember": "近藤沙樹",
-    "experiencedMembers": [
-      "畠山希美",
-      "山根涼羽"
-    ]
+    "experiencedMembers": ["畠山希美", "山根涼羽"]
   }
 ]

@@ -1,134 +1,47 @@
 {
   "尾崎世里花": {
-    "尾崎世里花": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "渡辺菜月": {
-      "count": 1,
-      "last": null
-    },
-    "北澤苺": {
-      "count": 1,
-      "last": null
-    }
+    "尾崎世里花": {"count": 1, "last": "2025-02-27"},
+    "渡辺菜月": {"count": 1, "last": null},
+    "北澤苺": {"count": 1, "last": null}
   },
   "信濃宙花": {
-    "信濃宙花": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "池田裕楽": {
-      "count": 1,
-      "last": null
-    },
-    "内海里音": {
-      "count": 1,
-      "last": null
-    },
-    "新井梨杏": {
-      "count": 1,
-      "last": null
-    }
+    "信濃宙花": {"count": 1, "last": "2025-02-27"},
+    "池田裕楽": {"count": 1, "last": null},
+    "内海里音": {"count": 1, "last": null},
+    "新井梨杏": {"count": 1, "last": null}
   },
   "曽川咲葵": {
-    "曽川咲葵": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "迫姫華": {
-      "count": 1,
-      "last": null
-    },
-    "久留島優果": {
-      "count": 1,
-      "last": null
-    },
-    "石田千穂": {
-      "count": 1,
-      "last": null
-    }
+    "曽川咲葵": {"count": 1, "last": "2025-02-27"},
+    "迫姫華": {"count": 1, "last": null},
+    "久留島優果": {"count": 1, "last": null},
+    "石田千穂": {"count": 1, "last": null}
   },
   "高雄さやか": {
-    "高雄さやか": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "岡田あずみ": {
-      "count": 1,
-      "last": null
-    },
-    "濵田響": {
-      "count": 1,
-      "last": null
-    }
+    "高雄さやか": {"count": 1, "last": "2025-02-27"},
+    "岡田あずみ": {"count": 1, "last": null},
+    "濵田響": {"count": 1, "last": null}
   },
   "中村舞": {
-    "中村舞": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "兵頭葵": {
-      "count": 1,
-      "last": null
-    },
-    "迫姫華": {
-      "count": 1,
-      "last": null
-    },
-    "岡村梨央": {
-      "count": 1,
-      "last": null
-    }
+    "中村舞": {"count": 1, "last": "2025-02-27"},
+    "兵頭葵": {"count": 1, "last": null},
+    "迫姫華": {"count": 1, "last": null},
+    "岡村梨央": {"count": 1, "last": null}
   },
   "原田清花": {
-    "原田清花": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "諸葛望愛": {
-      "count": 1,
-      "last": null
-    },
-    "濵田響": {
-      "count": 1,
-      "last": null
-    },
-    "森末妃奈": {
-      "count": 1,
-      "last": null
-    }
+    "原田清花": {"count": 1, "last": "2025-02-27"},
+    "諸葛望愛": {"count": 1, "last": null},
+    "濵田響": {"count": 1, "last": null},
+    "森末妃奈": {"count": 1, "last": null}
   },
   "福田朱里": {
-    "福田朱里": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "工藤理子": {
-      "count": 1,
-      "last": null
-    },
-    "石原侑奈": {
-      "count": 1,
-      "last": null
-    },
-    "奥田唯菜": {
-      "count": 1,
-      "last": null
-    }
+    "福田朱里": {"count": 1, "last": "2025-02-27"},
+    "工藤理子": {"count": 1, "last": null},
+    "石原侑奈": {"count": 1, "last": null},
+    "奥田唯菜": {"count": 1, "last": null}
   },
   "吉田彩良": {
-    "吉田彩良": {
-      "count": 1,
-      "last": "2025-02-27"
-    },
-    "谷口茉妃菜": {
-      "count": 1,
-      "last": null
-    },
-    "宗雪里香": {
-      "count": 1,
-      "last": null
-    }
+    "吉田彩良": {"count": 1, "last": "2025-02-27"},
+    "谷口茉妃菜": {"count": 1, "last": null},
+    "宗雪里香": {"count": 1, "last": null}
   }
 }
